@@ -8,7 +8,94 @@
 <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAIAAABt+uBvAAAWbUlEQVR42u1ceZgcVbU/59xbS0/PmslGyEYkbAlkD4ZFEMIWEiEgoKCiTwRRHmBAEBAeLoAbKkt8okEWDcoS4gugILKEhChJICFIXlgSQkhCltnSM9PdVXXPOe+PqpnwUN8LkMxEnTv19dTU1/N1f786y+/8zrmFMPBs6Fl/f1EPBD0A9QDUA1APQD0A9QDUA1APQD2rB6AegHoA6gGoB6B/sGV3o3tFqAoAoOmvHoD+FzqGpBgDAFhCz6pIj4t1LARrjWzZdtIJYx+46+KqwNMoJks9AAEAIKIhcg3bzvnicb/66ZdPPWH8I/de3qcqlLbIWvOvDhARAgC3tH/tslN+9sNzfd8vlt3hE/d56DeX79m7ym0rmt0AIwPVo7vngw1J5DBJbrv5vMsv+Fh7JABorCknPGxQ76lTxi9a+vrGNZtsZU66NR51jwUZa7gY1eeD2bd9+dyzPlqMxRo0BhHAM6Yt4n2G9X/0vsvGT9zbbW7pXl/rBguynuHm1mFD+/1h7jVHHXbAthITEQCIqigoABGVY66szJ06dcJbm1tWLH3d5EPQfw2AjDXc1DZuwt5z756x//ABzUXndRiIAqlmMAFiOZEgzJ05/eCG5rbnnlxOlbl/coAQ0RjDDdumnzLpwV9eOqB/XVuZPUsAiAiIGUqIoAqqgEjOadnp1OPGCsIzC19Ga8hgF7PILgIICRFAmgqXXjL9Zz861/O8OBEyhIAAqgCgKJkXoSqkgCGhKkROpk0+aMjg3g/NWyyA5JmupNpdARAZUscauRu+ceY3v3YacxpoEDpwUEixQQFUAYXUnFQBFBABW8t86Lhh++6351OPLy8WIxN6KvpPApAxRkpxDnT27Ree9+mjk4SNRQAEyGAABFQERFZFJBElRExNCxAUFAABW8o8ftTgww8d8ccnlrU0tZmc3zUY0S4Pye2lAfVVD91/xelTD04StpYAUDOLgY7AAwBaFRKo5CuIVaADHUBVUAGwZDY1ulFj955779eHDqjj5vauoZG0a9N5S/uwQb2feOiaow8bkSTsWYMAAEppVEZQABEFlbxPt8x67Jjjr1q1akOvCpM4RgQkIEQCNISE4HvU2JwM2mvA/fdcNWbMUG5u6wKMdpWLGWu4uW3EgUMe+fVX9/nQHknCnkeAAJguIAQCFAAEyPnm6hvuu/I/Zm/YvG3ew88dfPB+++3Vp5ywtWQJDAGhIqAoIFF70eVra6efNGnVK+tWv/zmrqbauwQg61luKEyZNmHuLy8ZNKDeOfGs0TT2YpqkAABU1BqK4vizX5r5k58+ZmrzVBEUCqW5Dy4aMWLwqP32VOHAkqHU1lAEWVQUW9ujovhHHzV+1cpX165cZypzuy4e7WyAEIwh3tzysZMn3nv7RbVVFc6JtQSgQNDBdhQBmcVa09pWPuPzN82ds8j2qWEWZaXAlmL3X/P+PH7s8H0/tIdz4hkCABZIBBKnUSIxQ1sxLsR49OTxxZbGl19YTRU53TVce2cChIgGiVvaLvjSlJ/f/EXf80TUGELUNCeBIiggYOLY88yb67d+/HM3PfnEi7ZPjXOc4quq5NnYybyHlwwe1Hf0yMFRkihiopg4jR0kLI7FibrERULHnXCIB27xwhWUC3drgJAQVKWp9Zqrz/jetWexIAAYg6iIiO/I6ZA48Xyz8rWNUz5+w/Llb5heVZyi07FUFa2JmB+87xklmHzEQcWIY4cskLA6J8wirKKAwq0ld/gRY6yWFy/4C4VhZ2bcvQBKqaDH+t1vn3XVxSdHMadxVbWTFacggmPxPLNoyavTz/r+G+sbbW3+XehAZ2FmiHL+0394Ecged+SIyGnilEUT1oQ1ZklYRUFVWtrjSYePr6/xFz61DHwPCXeit+0EgIw1UowqfTvnV5eeffrhiWMyhKCgiEidtkMILGqtuf+RJaee+f2GtsjkQ2aGtBJ795HhSjn/qceXbdjcdPxRI4FMKXaOIXYcOXWsCYsoIFJrKZ7w4dHDBtcufOoFViC708qRDwqQ8QwXioP6183++QXHf/SgJEnrTwAEUNROwowgqobwZ7+af855t0YA1lqJHAkgKzpBFhQhFmImFivK5ViJgMjkguef+cvKNW9POeHDLUVoLcWOIXbgWETStICeoWIpGj/+gNH77/H0489HTnZWyYYfZMrVetZtbRk1cb+5d35lr0H1zrG1pIqqKgqiKUVOSTEgASgsWrIGRMhaZulwJlWF9F9S93GsvmffWrfpsq/Pak+EAktErrEw9cSDr7723KL65XKJEJlFFIjAEBpCY0gVBvSrevG55eece2NropQLhLmbAEKwxriGwrHHj73rJ+f371ObJGytycQKUFUU1awKVciuI4YGAIABGMAJsAILOIHUKCIHsdPYaZS42ir/6UcXfWXGrWUwJvQAkZtaDxqz1w++e2Flnz7tbe2AyAKGgIjSVyJikb69K1e+8PK/X3jLxq0FU5X72zFul7pY2orgrdv+7XPH/vK2L9dW59mJtQZUO1Sd7cmkw8xRQUWh7LTstBRrOdJSpOVYSmUplblY5lKURFGcJM45p8yFtnjYfsPGjxm6+JkVhUKJPEMVwaY3ty5d+tLHjh8fVtVE5dgaAkSk9AeI0LPUXkoGf2jPE48du3DB8oZNLSYXfBAa+Z4BojSdF0pXXXHaTTd8hpBU1VAWd7Yn85T3gIKCpIKGompKg1ABNXs3pv6VqR6AhEiIaWQptZcHDx1y3ORRf1q4vHHLNgo8Cv0tG1ueXbj8qMNGVtTWF0tlY4whJCJLaAwZQs9SuRT37d9r6nFjnvjjksbN22w+kPeL0XsDiAxJwhjFN95w9lVfOdkxE2GqKG8vzLGjpABQIARMERDADDUFUVVAUeAsWmVhSDUrX1WBRRWg0Fr0q2uPOGT/55e81LChhUKfAm/r5pb5Tzw38oCB/QcPKZfLoWeMIZM5GhKBZ005Smrqa0+YPHrhsy9tWddgKsP3Z0fvASBjjZTiunzuvjtnnH36YUnM1hrstJZU/iLFLEMrIIKAgioiKAKoAGoavBVVNQ1AKRzp9fRgURFIKQ8rtraVMFc1+aixa1e/+daatzH0yfdaCqX5Tywee+Cg4fsOi+LY98gQGgJLaAiJ0LPGxa53n9rTTpn48qqNa/6y1lZVvI+ydkcBQkLZVqzL+w/e89VjjxhZKsXWGBVNl6gKaOcSURFlEVZlUU7/VGAnTtSxsmgiyo6Z1Tlxwi47EeckTiR2EiWcOE6cKEhcjtAPp5148NYNb7/64hoIffJtOZEnH/vzqP377z9i79ZiOcWIEJHIEKaBMoo5zOenT5u4ctWbr614w1bl3quv7RBAiAiJGzdy8O8fuHLcqL0AwPMMGSSDRO86smUMWUOeId9SYCnwKPQo51OFT7mAwpByIYU5EwYmDG0YeH7oBb4XBL71Petb63nW94LACwPP96zve4TYluDoMcNV4ldfeUuQyJqY4fFHF+87rO8BBw5vbU+sQUIyiIiQYWQwSYSMPW36wate37DqhdXv1Y52KM0jojo+5iMj9tmrX1s5zlWEwiLMaUZPdVVKhdKU0YjW1OStNZnbIyCknpVqHpoJqgDSkeYUMGV9rJCwsmTXEQk0Y8xx4tqL8Z71+blzn9rS1AaGiFCcYBxfc/kZn/rcye3FyPcyvZYy5QmMQYNamTOBJmee8+N5v11s+9a4xO1sHoQIxTLEDIbg/yh1OrSeLBrv6FJ4Z5WJf+NrZt8BEVigMtdZ4KWVlzYXrrj8tBmXfWJLY5x2kRCAEA2BZzH00KJWBMRx9Kkv3vLb+/9EfWp20I52OEhjqhAjpBpfdhgw9I4rBqwBY7ITa8D7m4fNDt9C4EPgQxhA4EPYcaQX/Y6T9Nz3wffAsxB4IArUKWgDItiq/DO/WyriDj1idKnMhGmoBkK0BjyDvkVECDw7/cQJbze2LFv+Bvp2R2pau4PMUBPeb/geQ/foVWgrGUOdNzbzk6z4UhHQzINAQR1vj4kK2y1PVEEhca61rRg75xyzqICqaGcz6N02ph0fp4hEhdZS59vIGFcq9xlYP3LkUGD1DFoCSikkdVJXsKjCmgu8UeOGw68X4I4pbHaHXVEhSb5z7SdHHTAkcWwN6fZhuc4uTdqGyE5SLiMKCCBZwQUKwALCKoCOpb1YLkdJHLs44di5KBHnNHbiBMqJIwSLkBEkonI5KpWTfnW5W26Z8+SClVQRiKixxIVi75pw5k8unnTYiJbm2PNSpqlpW4AQEdGxqkHfw4uuvOPmmb/H6rzsWATY0RiEhNoW9auvmHfv1yaO2TtO2LNGVdP2hGIaRLTzbqfRVzvuUkoUWVOCk5IdSERFiTPKA4mThCV2EseSsCYsiWNmdiyOtdDalrAO65+/86f33T9nEVblVMRYw9uKB40Y+M1vnzN0n31KpXI+tDZzrpQTgWfRgNbkTblYOv+S2389+2mqrxaVHdSMdjgGKZjQb20tz3t4yaGHHDB0YL1jTlvHSFkU1Y62cQdYmDb+NGtyYWpzqa9lViZpPhQWJ8zMDiStZJlQCCStfMvlpKm5laLmH3//7j8+vhyrK1TUWMNbWw45dN9Zt19Z169/VCyHgQFQzFwPAUgAoliqKm1rc+HUs3/4yLznbN+aTiFhJzNpVaXAa2uP5sxZOGRo31EjhjgnqciQDR+k8QOxAycU2N5DTQv6rB8GmJVm2AkuZq1nBZFMvVZFIhTRXEUwoIZ+8J27lj3/hqmrUlEyJC3tJ580acZVX0iwIiqXPGsIgQgNZCQIEOJEqqu9Na+9ddqnv790yeu2d7VLeBfWYqpKvi07njNn0cCB9RNGD4tjZ4zB1CayKY3USEgyQ8K/jrkKmQCUeZ92FGiinRMwogAIUSK5XMiFrZdfNnPFinWmrlJYAECbCxdfcPIXLv5sS0lRE2PMX3X6wTH3q/dXv/Lm6Z+8fvXaraYuzwnv8mpeVckQeHbevCX1vasPmTA8LVk7ycB2GvMOrb5D8UAFyKrTdGIqK/RVFDitxQREQECJME64prZy7cqXZ1x48+p1jVSdA1VlwSi6+opPnHzmtIaWYs4DQ6aD+mS9ExEtxVJbHS5asOyzn//h203t71sYej96kCogInnmdw8tZubJRx7EIojQISZnKR8Bs0yRRSRUgLQQyxKZgog6UcfCosLCTp1o4jRxEiVa36t6zUsrLvnKzE3bypQPAEAiV4Fy043nf+S4ozduKQReJo6kzpU2bgEgEd2zf8UD9/7h/AtmtjqlnCcsXa5JI5qcP/+x5xu3laYcOzblzWn8UURAVO1Itqqp7YBCdUgVPlUE5IfkBeT55PnG920Y2DDn5UIvDHzrWbJ+ENj5j82/4opZTSVHOR8RpBj1qwpn3nrR6EkTN25pDjxK3TDtK3XeClHsU+Pfc/cjV1w7WwKffPO+0fmgmnQmvG4tnHnWR372o3PzFQFzGrZVAUSAs2yVFV+W6Ddzn12/sSGXz0UxZ7p1h+yYhmdRjVmNNRvXb/rFHY+BF6BHRMQt7YP37DXrthn9h+29YXOzseSciAimFTxCmlIN2V6V5gfXzfrVPfOxtuqDb2z4YFsRFJxj26f6nnue2fB20wN3XtK7V6VjMdQ5KJfyXxIQVQDVutrKL194W6GhFfIBOP7bfb4OOQmr8gBARNzcPnrU0Nk/v7DXgAHrthRrK71yLEKoiirAoMaQY/V8v76SvnfdL2bPnm9613BnydtdXY13Trq4xtZxE4bf/4uL9hrc1zkmQ6qZQqYpLVSMYulVRcv+8tbJp1+3sbHNr85xwu9kmO9azGI94xoKhx858sG7LslXV25uTiLWYpnLMUeJxGmXVcGxhhU5aG/6znW3Pz1/pamr/IBa/U7urIqozYcb1m5+6HdLJk3Ye9DAPkkiSJQ5mIKkTQ3AQpGHDKw74pD9Fy54acv6RsoFzKx/Z1lr3NaWE6aMf+DOGfmqipZ2ViRmEFFJKz8FRXBOKqsrqdR08UU/WrL49b/uZe8WvXkRNRVBU0Prbx9efOjB++41pE+cMCJ15u+07LCGWksycGD9KSd9eMnyN9a9st5Whn+t8iGiMcSNreedd/wdt36xIheUnRAZFmABFnEMqQNFsVRXVWxa/eqlM25+ZfUWW5ffiejs5OkOFTU5r70Yz5m7aN99Bhy4/6DYiSJqln0x9TVEaitxrjI/7bhxi19YtW7VhncN+GQjsY2Fy756yk3Xn01I2jHx2lnlsSizlmLuVVO5cunzF190y8aGIlWG7GS3ng9Syaj2Aw8u6t2n+pBxe8dplEHsNCJVAMJSmY0fTJ0yYd36zauWrzYVuYyAE6oTLcff+Prp377yDOcYCYioM9qqoigwS5RofU3u4bmPXnX1HW1qzAcgO106YZZSbTXmkYeXBIE96rADElERAAVOb76CiIpiKWaH3tSPHVZuLy5dsMLkc6mEGgrf8Z9f+vdzjo8SZ41JG0npyIYoCmDC4gTrqsO7b5/zret+7XIhWhLRf5gRvJRqm8D746PPb9zcNPXYsQqUsAqQE0zriTSRK0scy5FHjUmi4uJnV6pCKDLrpxd+8pRJbUUX+sZsL2Iw1eacY2NsYOXrV94287bfU03VLt3FuWvnpE0+t3TByrUbGk6aMl7RRIkAvkMhEgFAUW0rJUcfMzHnyfpX1t0688JjjpnQWEhC3xoCwnc0shETJ/nQurh83gW33Pebhea9KDvdyYP+H4rUUJg2bcKsm88PK6vaSg6QElYn6pwmorGTOBFWyIde1Na6R/9eLomrcja06FvwCKijhV1OJBfaNW9uOfUzNy5/ce1OJDvduV/MJWzqqx96eOnkU761ZXNDvsImjgmBUBEVOxQhVS20xxTkmwslQkIAQ2AQiNKJYUpYc6F9+dUNx3/8+uUrugidLtpQx45tr6qXVqybdsb169a+3avGY+Y09KbSB2RTDcrsCFFAM+kjGzNXduz75vH5KyafeO1ra7ea2i5Cp+t2+6Q0cuvG5t89unji2GGDhvRvao2dQsIinMmvhOhZ9C0FHvkGDaIhRVB24nn27vsWfPq8mc2l2FQEzALwT7clkx2b6oo3N2075RPffWb+sl61YTniTJzWjB51ykdIiAQqAICeb6+5/jdnn3NzEZByflei09U7DlWUAq8U8yMP/Xn4sH4jDxrW2p4AADM40XSezrdZOx9Vcr4B4Muuvec7N/7W1FUCYpftguq2LZmqSh7FDA/PW1RX6Y2beOC2tqhDcYRs2MEjUq3O27bW9tPO/uHddz1l6qtEu+eJFd2wqVcV0n7VU394IR/ooYePai8lBsEQehYDj1C1rtZv2tL48c/9+MknXrJ9a7osJO82++ZTqh0GC55cVuXBxEmjm1oTETWEwtq7Pvf6qjemn/m9ZcvesL2qXPeh050PFkhxojBc8NSLhcat4w4ZGbNR0aF7Vr728munfep7a9c3mdo8dys63Q4QKKjJhS/++b+bNm868YQP9+td+ezTz332Cz/eUiibXaBd/OMBlIZtW5VftXzNxs1btjU3XnDprCIDhbtEu9gda7Ed3ixEWiwDC+RDpG5I57v7A5ZUhCpCAFCV3Qed3esRXbLbPHWq5yFvPQD1ANQDUA9APQD1ANQDUM/qAagHoB6AegDqAWi3Xv8DNagrfVZD0WoAAAAASUVORK5CYII=">
 <script>
 /* ===== À CONFIGURER ===== */
-window.INADOR = {
+window.INADOR = {const SHEET_NAME = 'Leads';
+const NOTIFY_EMAIL = ''; // Optionnel : ex. 'contact@inador.fr'
+
+function doPost(e) {
+  try {
+    const p = (e && e.parameter) || {};
+    const multi = (e && e.parameters) || {};
+
+    const ss = SpreadsheetApp.getActiveSpreadsheet();
+    let sheet = ss.getSheetByName(SHEET_NAME);
+    if (!sheet) {
+      sheet = ss.insertSheet(SHEET_NAME);
+    }
+
+    const headers = [
+      'date_serveur', 'date_client', 'page_campaign',
+      'company', 'siren', 'sector', 'size',
+      'name', 'job', 'email', 'phone',
+      'need', 'domains', 'program', 'trainees', 'format',
+      'message', 'optin',
+      'referrer', 'page', 'utm_source', 'utm_medium',
+      'utm_campaign', 'utm_term', 'utm_content', 'click_id'
+    ];
+
+    if (sheet.getLastRow() === 0) {
+      sheet.appendRow(headers);
+    }
+
+    const domainsRaw = multi['domains[]'] || p['domains[]'] || p.domains || '';
+    const domains = Array.isArray(domainsRaw) ? domainsRaw.join(', ') : String(domainsRaw);
+
+    const row = [
+      new Date().toISOString(),
+      p.date || '',
+      p.page_campaign || '',
+      p.company || '',
+      p.siren || '',
+      p.sector || '',
+      p.size || '',
+      p.name || '',
+      p.job || '',
+      p.email || '',
+      p.phone || '',
+      p.need || '',
+      domains,
+      p.program || '',
+      p.trainees || '',
+      p.format || '',
+      p.message || '',
+      p.optin ? 'oui' : 'non',
+      p.referrer || '',
+      p.page || '',
+      p.utm_source || '',
+      p.utm_medium || '',
+      p.utm_campaign || '',
+      p.utm_term || '',
+      p.utm_content || '',
+      p.click_id || ''
+    ];
+
+    sheet.appendRow(row);
+
+    if (NOTIFY_EMAIL) {
+      MailApp.sendEmail({
+        to: NOTIFY_EMAIL,
+        subject: 'Nouveau lead INADOR — ' + (p.company || 'Sans société'),
+        body: [
+          'Société : ' + (p.company || '-'),
+          'Contact : ' + (p.name || '-') + ' (' + (p.job || '-') + ')',
+          'Email : ' + (p.email || '-'),
+          'Téléphone : ' + (p.phone || '-'),
+          'Besoin : ' + (p.need || '-') + (domains ? ' [' + domains + ']' : ''),
+          'Programme : ' + (p.program || '-'),
+          'Effectif à former : ' + (p.trainees || '-') + ' | Format : ' + (p.format || '-'),
+          'Message : ' + (p.message || '-')
+        ].join('\n')
+      });
+    }
+
+    return ContentService
+      .createTextOutput(JSON.stringify({ ok: true }))
+      .setMimeType(ContentService.MimeType.JSON);
+  } catch (err) {
+    return ContentService
+      .createTextOutput(JSON.stringify({ ok: false, message: err.message }))
+      .setMimeType(ContentService.MimeType.JSON);
+  }
+
   endpoint: "",  // URL /exec de votre application Google Apps Script
   campaign: "",  // nom de campagne enregistré avec chaque demande (facultatif)
   email: "",     // email affiché si le formulaire n'est pas connecté
