@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formation IA, anglais et marketing digital en entreprise | INADOR</title>
+<meta name="description" content="Formation professionnelle pour les PME en France : IA et ChatGPT, anglais professionnel, marketing digital. Demandez un diagnostic gratuit.">
+<link rel="icon" href="data:image/png;base64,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">
+<script>
+/* ===== À CONFIGURER ===== */
+window.INADOR = {
+  endpoint: "",  // URL /exec de votre application Google Apps Script
+  campaign: "",  // nom de campagne enregistré avec chaque demande (facultatif)
+  email: "",     // email affiché si le formulaire n'est pas connecté
+  ga4: ""        // identifiant Google Analytics 4 : G-XXXXXXXXXX
+};
+</script>
+<style>
+body.inador{--navy:#153451;--blue:#2563EB;--soft:#F5F7FA;--teal:#0F766E;--text:#3d5166;--line:#dfe5ee;margin:0;background:#fff;color:var(--text);font:400 1rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.inador *,.inador *::before,.inador *::after{box-sizing:border-box}
+.inador [hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+.inador h1,.inador h2,.inador h3,.inador h4{color:var(--navy);line-height:1.2;margin:0 0 .6em;font-weight:800;letter-spacing:-.015em;text-wrap:balance;font-family:inherit}
+.inador h1{font-size:clamp(1.9rem,3.6vw,2.75rem)}
+.inador h2{font-size:clamp(1.6rem,3vw,2.3rem)}
+.inador h3{font-size:1.2rem}
+.inador h4{font-size:.95rem;margin:1.3em 0 .6em}
+.inador p{margin:0 0 1em}
+.inador a{color:var(--blue)}
+.inador img{max-width:100%;height:auto}
+.inador :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.narrow{max-width:800px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:100}
+.ic{width:1.25em;height:1.25em;flex:none}
+.inador .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;background:var(--teal);color:#fff;border:2px solid var(--teal);border-radius:10px;padding:.85em 1.4em;font:700 1rem/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-decoration:none;cursor:pointer;text-align:center;transition:transform .2s,box-shadow .2s,background .2s}
+.inador .btn:hover{background:#0b5f58;border-color:#0b5f58;transform:translateY(-2px);box-shadow:0 10px 24px rgba(15,118,110,.25)}
+.inador .btn:disabled{opacity:.65;cursor:wait;transform:none}
+.inador .btn-ghost{background:transparent;color:var(--navy);border-color:var(--line)}
+.inador .btn-ghost:hover{background:var(--soft);border-color:var(--navy);box-shadow:none}
+.inador .btn-light,.inador .btn-light:hover{background:#fff;border-color:#fff;color:var(--navy)}
+.inador .btn-sm{padding:.55em 1em;font-size:.9rem}
+.inador .btn-block{width:100%}
+.inador .link{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.admin-bar .top{top:32px}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:70px;gap:16px}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;margin:0}
+.brand img{width:38px;height:auto}
+.word{font-weight:800;font-size:1.35rem;letter-spacing:.08em;color:var(--navy)}
+.mirror{display:inline-block;transform:scaleX(-1)}
+.top nav{display:flex;align-items:center;gap:24px}
+.inador .top nav a:not(.btn){color:var(--navy);text-decoration:none;font-weight:600;font-size:.93rem}
+.inador .top nav a.btn{color:#fff}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:8px;color:var(--navy);font-size:1.1rem}
+.hero{padding:72px 0 80px;background:radial-gradient(1000px 500px at 90% 0,#e3ecfd 0,transparent 70%),var(--soft)}
+.grid2{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.eyebrow,.kicker{color:var(--blue);font-weight:800;font-size:.8rem;text-transform:uppercase;letter-spacing:.1em}
+.lead{font-size:1.13rem}
+.visual{margin:0}.visual img{display:block;width:100%;border-radius:20px;box-shadow:0 24px 60px rgba(21,52,81,.16)}
+.inador ul.checks{list-style:none;padding:0;margin:0 0 1.6em}
+.checks li{display:flex;gap:10px;margin:.5em 0;color:var(--navy);font-weight:600}
+.checks .ic{color:var(--teal);margin-top:.18em}
+.checks.small li{font-weight:500;font-size:.93rem}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-cert{display:flex;gap:12px;margin:28px 0 0!important;font-size:.82rem;line-height:1.5}
+.hero-cert .ic{font-size:1.7rem;color:var(--blue)}
+.sec{padding:88px 0}
+.soft{background:var(--soft)}
+.head{text-align:center;max-width:720px;margin:0 auto 44px}
+.center{text-align:center;margin:36px 0 0!important}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 8px 28px rgba(21,52,81,.06)}
+.card .btn{margin-top:auto}
+.badge{display:inline-grid;place-items:center;width:56px;height:56px;border-radius:14px;background:linear-gradient(135deg,var(--blue),var(--navy));color:#fff;font-size:1.45rem;margin-bottom:18px;flex:none}
+.badge.sm{width:44px;height:44px;font-size:1.1rem;border-radius:11px;margin:0}
+.inador ul.chips{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0}
+.chips li{background:var(--soft);border:1px solid var(--line);border-radius:99px;padding:3px 11px;font-size:.8rem;color:var(--navy)}
+.card ul.checks{margin-bottom:22px!important}
+.inador dialog{border:0;border-radius:18px;padding:32px;width:min(620px,100% - 24px);max-height:88vh;color:var(--text);box-shadow:0 30px 80px rgba(0,0,0,.3)}
+.inador dialog::backdrop{background:rgba(10,28,46,.65)}
+.close{position:absolute;right:14px;top:14px;background:var(--soft);border:0;border-radius:8px;padding:8px;cursor:pointer;color:var(--navy)}
+.inador ul.programs{list-style:none;padding:0;margin:0 0 22px}
+.programs li{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);color:var(--navy);font-weight:600}
+.programs a{font-size:.85rem;white-space:nowrap}
+.inador ul.why{list-style:none;padding:0;margin:28px 0;display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.why li{display:flex;gap:12px}
+.why h3{font-size:1rem;margin:0 0 4px}.why p{font-size:.9rem;margin:0}
+.navy{background:var(--navy);color:#cfdbe8}
+.inador .navy h2,.inador .navy h3{color:#fff}
+.inador ol.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.steps li{counter-increment:s;border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:26px;position:relative;background:rgba(255,255,255,.04)}
+.steps li::after{content:"0" counter(s);position:absolute;right:20px;top:20px;font-weight:800;font-size:1.7rem;color:rgba(255,255,255,.22)}
+.finance{display:flex;gap:28px;border:1px solid var(--line);border-radius:20px;padding:40px;background:linear-gradient(120deg,#fff 55%,#eef3fe)}
+.note{font-size:.85rem}
+.cert{display:flex;flex-wrap:wrap;gap:16px;align-items:center;border-left:4px solid var(--blue);padding-left:16px;margin:20px 0}
+.cert p{margin:0;font-weight:600;color:var(--navy);font-size:.9rem;flex:1 1 260px}
+.form-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:48px;align-items:start}
+.pitch{position:sticky;top:110px}
+.direct{display:flex;gap:10px;align-items:center;font-weight:700}
+.form-card{background:#fff;border-radius:20px;padding:36px;box-shadow:0 18px 50px rgba(21,52,81,.1);min-width:0}
+.inador fieldset{border:0;padding:0;margin:0 0 24px;min-width:0}
+.inador legend{font-weight:800;color:var(--navy);margin-bottom:10px;padding:0}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.inador form label{display:block;font-size:.87rem;font-weight:600;color:var(--navy)}
+.inador input:not([type=radio]):not([type=checkbox]),.inador select,.inador textarea{display:block;width:100%;margin-top:5px;padding:12px 13px;border:1px solid #b9c5d5;border-radius:9px;background:#fff;color:var(--navy);font:500 1rem/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.inador textarea{resize:vertical}
+.inador [aria-invalid=true]{border-color:#b42318!important}
+.err{display:block;color:#b42318;font-size:.8rem;font-weight:600;margin:4px 0 0}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.inador .pills label{position:relative;cursor:pointer}
+.pills input{position:absolute;opacity:0;pointer-events:none}
+.pills span{display:block;border:1px solid #b9c5d5;border-radius:99px;padding:8px 16px;font-size:.88rem}
+.pills input:checked+span{background:var(--navy);border-color:var(--navy);color:#fff}
+.pills input:focus-visible+span{outline:3px solid var(--blue);outline-offset:2px}
+.pills.sub{margin-top:14px}.pills.sub p{width:100%;margin:0;font-size:.85rem}
+.chosen{font-size:.88rem;margin:12px 0 0!important}
+.hp{position:absolute!important;left:-9999px}
+.consent{display:flex!important;gap:10px;margin:16px 0;font-weight:500!important}
+.consent input{margin-top:5px;flex:none}
+.cf-turnstile{margin-bottom:14px}
+.status{border-radius:9px;padding:12px;font-weight:600;font-size:.9rem}
+.status.error{background:#fef0ee;color:#912018}
+#lead-ok{text-align:center;padding:40px 0}
+.inador details{border-bottom:1px solid var(--line)}
+.inador summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;cursor:pointer;list-style:none;color:var(--navy)}
+.inador summary::-webkit-details-marker{display:none}
+.inador summary h3{margin:0;font-size:1.04rem}
+.inador details[open] summary .ic{transform:rotate(45deg)}
+.final{background:linear-gradient(120deg,var(--navy),#1d4a9e 80%,var(--blue));text-align:center;padding:72px 0;color:#dbe6f5}
+.inador .final h2{color:#fff}
+.foot{background:#0d2338;color:#b9c8da;padding:48px 0 32px;font-size:.9rem}
+.foot .word{color:#fff}.foot .brand{margin-bottom:12px}
+.foot nav{display:flex;flex-wrap:wrap;gap:20px;margin:18px 0}
+.inador .foot nav a,.foot nav .link{color:#fff}
+.small{font-size:.8rem}
+.legal{max-width:760px;padding:56px 0 72px}.legal h2{font-size:1.3rem;margin-top:1.6em}
+.inador a.sticky{display:none}
+#consent{position:fixed;z-index:50;left:16px;right:16px;bottom:16px;max-width:760px;margin:auto;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:0 14px 44px rgba(0,0,0,.2);display:flex;gap:18px;align-items:center;font-size:.86rem}
+#consent p{margin:0}#consent div{display:flex;gap:8px}
+.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.js .reveal.in{opacity:1;transform:none}
+@media(max-width:1000px){
+ .cards{grid-template-columns:1fr;max-width:620px;margin:auto}
+ .grid2,.form-grid{grid-template-columns:1fr;gap:36px}
+ .pitch{position:static}
+ .inador ol.steps{grid-template-columns:1fr 1fr}
+ .burger{display:block}
+ .top nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;padding:20px;border-bottom:1px solid var(--line);gap:16px}
+ .top nav.open{display:flex}
+}
+@media(max-width:600px){
+ .row,.inador ul.why,.inador ol.steps{grid-template-columns:1fr}
+ .sec{padding:60px 0}.hero{padding:40px 0 52px}
+ .actions .btn{width:100%}
+ .form-card{padding:22px}
+ .finance{flex-direction:column;padding:26px;gap:8px}
+ .programs li{flex-direction:column;align-items:flex-start;gap:2px}
+ .inador a.sticky.show{display:flex;position:fixed;z-index:30;left:14px;right:14px;bottom:14px;color:#fff}
+ #consent{flex-direction:column;align-items:stretch}
+ .foot{padding-bottom:96px}
+}
+@media(max-width:782px){.admin-bar .top{top:46px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.inador *{transition:none!important}.js .reveal{opacity:1;transform:none}}
+
+.legal-dlg h2{font-size:1.4rem}.legal-dlg h2~h2{font-size:1.05rem}
+</style>
+</head>
+<body class="inador">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#contenu"><img src="data:image/png;base64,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" alt="" width="38" height="38"><span class="word" role="img" aria-label="INADOR"><span aria-hidden="true">INADO<span class="mirror">R</span></span></span></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></svg></button>
+    <nav id="nav" aria-label="Navigation principale">
+      <a href="#formations">Formations</a>
+      <a href="#pourquoi">Pourquoi nous</a>
+      <a href="#methode">Méthode</a>
+      <a href="#financement">Financement</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-sm" href="#contact" data-cta="header">Diagnostic gratuit</a>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+  <section class="hero">
+    <div class="wrap grid2">
+      <div>
+        <p class="eyebrow">Formation professionnelle pour les PME · France</p>
+        <h1>Développez les compétences de vos équipes. Préparez votre entreprise aux défis de demain.</h1>
+        <p class="lead">Intelligence artificielle, anglais professionnel et marketing digital : accompagnez vos collaborateurs dans leur montée en compétences avec des formations adaptées aux réalités de votre entreprise.</p>
+        <ul class="checks">
+          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg>Des formations adaptées aux besoins des PME.</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg>Des compétences directement applicables en entreprise.</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg>Des parcours personnalisables en présentiel ou à distance.</li>        </ul>
+        <div class="actions">
+          <a class="btn" href="#contact" data-cta="hero-diagnostic">Demander un diagnostic gratuit <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></svg></a>
+          <a class="btn btn-ghost" href="#formations" data-cta="hero-formations">Découvrir nos formations</a>
+        </div>
+                <p class="hero-cert"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" /> <path d="m16 9-5.5 5.5L8 12" /></svg><span><strong>Organisme certifié Qualiopi</strong><br>La certification qualité a été délivrée au titre de la catégorie d’action suivante : actions de formation.</span></p>
+              </div>
+      <figure class="visual"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNTIwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjUyMCI+PHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI1MjAiIGZpbGw9IiNlOGVlZmIiLz48Y2lyY2xlIGN4PSI1NjAiIGN5PSI2MCIgcj0iMTUwIiBmaWxsPSIjZDhlNGZkIi8+PGNpcmNsZSBjeD0iNDAiIGN5PSI0NzAiIHI9IjEzMCIgZmlsbD0iI2Q5ZWZlYyIvPjxyZWN0IHg9IjEzMCIgeT0iNTAiIHdpZHRoPSIzODAiIGhlaWdodD0iMjIwIiByeD0iMTYiIGZpbGw9IiMxNTM0NTEiLz48cmVjdCB4PSIxNDgiIHk9IjY4IiB3aWR0aD0iMzQ0IiBoZWlnaHQ9IjE4NCIgcng9IjgiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB4PSIxNzAiIHk9IjkwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjExIiByeD0iNSIgZmlsbD0iIzE1MzQ1MSIvPjxyZWN0IHg9IjE3MCIgeT0iMTEwIiB3aWR0aD0iODAiIGhlaWdodD0iOCIgcng9IjQiIGZpbGw9IiNiOWM1ZDUiLz48cmVjdCB4PSIxNzQiIHk9IjE5OCIgd2lkdGg9IjE5IiBoZWlnaHQ9IjM0IiByeD0iNCIgZmlsbD0iIzI1NjNFQiIvPjxyZWN0IHg9IjIwNCIgeT0iMTgwIiB3aWR0aD0iMTkiIGhlaWdodD0iNTIiIHJ4PSI0IiBmaWxsPSIjMjU2M0VCIi8+PHJlY3QgeD0iMjM0IiB5PSIxODYiIHdpZHRoPSIxOSIgaGVpZ2h0PSI0NiIgcng9IjQiIGZpbGw9IiMyNTYzRUIiLz48cmVjdCB4PSIyNjQiIHk9IjE1OCIgd2lkdGg9IjE5IiBoZWlnaHQ9Ijc0IiByeD0iNCIgZmlsbD0iIzI1NjNFQiIvPjxyZWN0IHg9IjI5NCIgeT0iMTQwIiB3aWR0aD0iMTkiIGhlaWdodD0iOTIiIHJ4PSI0IiBmaWxsPSIjMEY3NjZFIi8+PGcgc3Ryb2tlPSIjMjU2M0VCIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiPjxwYXRoIGQ9Ik0zNzAgMTMwbDQ1IDMwIDQyLTQyTTQxNSAxNjBsLTggNTQgNTgtMjIiLz48L2c+PGNpcmNsZSBjeD0iMzcwIiBjeT0iMTMwIiByPSIxMyIgZmlsbD0iIzI1NjNFQiIvPjxjaXJjbGUgY3g9IjQxNSIgY3k9IjE2MCIgcj0iMTkiIGZpbGw9IiMxNTM0NTEiLz48Y2lyY2xlIGN4PSI0NTciIGN5PSIxMTgiIHI9IjEyIiBmaWxsPSIjMEY3NjZFIi8+PGNpcmNsZSBjeD0iNDA3IiBjeT0iMjE0IiByPSIxMSIgZmlsbD0iIzBGNzY2RSIvPjxjaXJjbGUgY3g9IjQ2NSIgY3k9IjE5MiIgcj0iMTQiIGZpbGw9IiMyNTYzRUIiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjAgMzc2KSBzY2FsZSgxKSI+PHBhdGggZD0iTS0zNCAtOTZxLTggNjIgNCA3NGg2MHExMi0xMiA0LTc0eiIgZmlsbD0iIzNiMmEyNCIvPjxwYXRoIGQ9Ik0tNTggNjJxMC05MiA1OC05MnQ1OCA5MnoiIGZpbGw9IiMyNTYzRUIiLz48cmVjdCB4PSItMTEiIHk9Ii00OCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjI2IiByeD0iMTAiIGZpbGw9IiNlOGI4OTQiLz48Y2lyY2xlIGN5PSItNzAiIHI9IjMwIiBmaWxsPSIjZThiODk0Ii8+PHBhdGggZD0iTS0zMSAtNzJxLTItMzQgMzEtMzR0MzEgMzRxLTE0LTQtMjQtMThxLTE0IDE2LTM4IDE4eiIgZmlsbD0iIzNiMmEyNCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMjAgMzYyKSBzY2FsZSgxKSI+PHBhdGggZD0iTS01OCA2MnEwLTkyIDU4LTkydDU4IDkyeiIgZmlsbD0iIzE1MzQ1MSIvPjxyZWN0IHg9Ii0xMSIgeT0iLTQ4IiB3aWR0aD0iMjIiIGhlaWdodD0iMjYiIHJ4PSIxMCIgZmlsbD0iIzhkNWEzYyIvPjxjaXJjbGUgY3k9Ii03MCIgcj0iMzAiIGZpbGw9IiM4ZDVhM2MiLz48cGF0aCBkPSJNLTMxIC03MnEtMi0zNCAzMS0zNHQzMSAzNHEtMTQtNC0yNC0xOHEtMTQgMTYtMzggMTh6IiBmaWxsPSIjMWMxNDEyIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUyMCAzNzYpIHNjYWxlKDEpIj48cGF0aCBkPSJNLTU4IDYycTAtOTIgNTgtOTJ0NTggOTJ6IiBmaWxsPSIjMEY3NjZFIi8+PHJlY3QgeD0iLTExIiB5PSItNDgiIHdpZHRoPSIyMiIgaGVpZ2h0PSIyNiIgcng9IjEwIiBmaWxsPSIjZjJjOWE1Ii8+PGNpcmNsZSBjeT0iLTcwIiByPSIzMCIgZmlsbD0iI2YyYzlhNSIvPjxwYXRoIGQ9Ik0tMzEgLTcycS0yLTM0IDMxLTM0dDMxIDM0cS0xNC00LTI0LTE4cS0xNCAxNi0zOCAxOHoiIGZpbGw9IiM4YTRiMmEiLz48L2c+PHJlY3QgeD0iNDAiIHk9IjQyMCIgd2lkdGg9IjU2MCIgaGVpZ2h0PSIyMiIgcng9IjExIiBmaWxsPSIjMTUzNDUxIi8+PHJlY3QgeD0iOTAiIHk9IjQ0MiIgd2lkdGg9IjE0IiBoZWlnaHQ9Ijc4IiBmaWxsPSIjM2E1NTczIi8+PHJlY3QgeD0iNTM2IiB5PSI0NDIiIHdpZHRoPSIxNCIgaGVpZ2h0PSI3OCIgZmlsbD0iIzNhNTU3MyIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0MCA0MDgpIj48cmVjdCB4PSItNTIiIHk9Ii02MiIgd2lkdGg9IjEwNCIgaGVpZ2h0PSI2NCIgcng9IjciIGZpbGw9IiNjOWQ2ZTgiLz48Y2lyY2xlIGN5PSItMzAiIHI9IjgiIGZpbGw9IiNGRkZGRkYiLz48cmVjdCB4PSItNjYiIHk9IjIiIHdpZHRoPSIxMzIiIGhlaWdodD0iOCIgcng9IjQiIGZpbGw9IiM5ZmIyY2MiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzIwIDQwOCkiPjxyZWN0IHg9Ii01MiIgeT0iLTYyIiB3aWR0aD0iMTA0IiBoZWlnaHQ9IjY0IiByeD0iNyIgZmlsbD0iI2M5ZDZlOCIvPjxjaXJjbGUgY3k9Ii0zMCIgcj0iOCIgZmlsbD0iI0ZGRkZGRiIvPjxyZWN0IHg9Ii02NiIgeT0iMiIgd2lkdGg9IjEzMiIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzlmYjJjYyIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MDAgNDA4KSI+PHJlY3QgeD0iLTUyIiB5PSItNjIiIHdpZHRoPSIxMDQiIGhlaWdodD0iNjQiIHJ4PSI3IiBmaWxsPSIjYzlkNmU4Ii8+PGNpcmNsZSBjeT0iLTMwIiByPSI4IiBmaWxsPSIjRkZGRkZGIi8+PHJlY3QgeD0iLTY2IiB5PSIyIiB3aWR0aD0iMTMyIiBoZWlnaHQ9IjgiIHJ4PSI0IiBmaWxsPSIjOWZiMmNjIi8+PC9nPjwvc3ZnPg==" alt="Équipe d’entreprise collaborant autour d’outils numériques" width="640" height="520" fetchpriority="high"></figure>
+    </div>
+  </section>
+
+  <section id="formations" class="sec soft">
+    <div class="wrap">
+      <header class="head"><h2>Nos trois domaines de formation en entreprise</h2><p>Choisissez un domaine, ou combinez-les dans un même parcours pour vos collaborateurs.</p></header>
+      <div class="cards">
+              <article class="card reveal" id="formation-ia">
+          <span class="badge"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 13h4" /> <path d="M12 18h6a2 2 0 0 1 2 2v1" /> <path d="M12 8h8" /> <path d="M12 9a4.17 4.17 0 0 1-3 4" /> <path d="M16 8V5a2 2 0 0 1 2-2" /> <path d="M6 18a4 4 0 0 1-2-7.465" /> <path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" /> <path d="M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518" /> <circle cx="16" cy="13" r=".5" fill="currentColor" /> <circle cx="18" cy="3" r=".5" fill="currentColor" /> <circle cx="20" cy="21" r=".5" fill="currentColor" /> <circle cx="20" cy="8" r=".5" fill="currentColor" /></svg></span>
+          <p class="kicker">Intelligence artificielle</p>
+          <h3>Faites de l’intelligence artificielle un levier de productivité.</h3>
+          <p>Aidez vos équipes à comprendre l’IA générative et à l’utiliser avec méthode dans leur métier.</p>
+          <h4>Formations proposées</h4>
+          <ul class="chips"><li>Initiation à l’intelligence artificielle</li><li>ChatGPT et IA générative</li><li>Techniques de prompting professionnel</li><li>Automatisation des tâches</li><li>IA appliquée aux ressources humaines</li><li>IA pour les commerciaux et les managers</li></ul>
+          <h4>Bénéfices visés</h4>
+          <ul class="checks small"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg>Optimiser les tâches quotidiennes</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg>Améliorer la productivité</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg>Découvrir de nouveaux usages professionnels</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg>Accompagner la transformation digitale</li></ul>
+          <button type="button" class="btn btn-block" data-open="dlg-ia" data-cta="carte-ia">Découvrir les formations IA</button>
+        </article>
+        <dialog id="dlg-ia" aria-labelledby="dlg-t-ia">
+          <button type="button" class="close" data-close aria-label="Fermer"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></svg></button>
+          <h3 id="dlg-t-ia">Formations Intelligence artificielle</h3>
+          <p>Sélectionnez un programme : votre demande sera préremplie. Contenu, durée, prérequis et tarif sont précisés dans la proposition.</p>
+          <ul class="programs">
+                        <li><span>Initiation à l’intelligence artificielle</span><a href="#contact" data-need="ia" data-program="Initiation à l’intelligence artificielle" data-cta="programme">Demander ce programme</a></li>
+                        <li><span>ChatGPT et IA générative</span><a href="#contact" data-need="ia" data-program="ChatGPT et IA générative" data-cta="programme">Demander ce programme</a></li>
+                        <li><span>Techniques de prompting professionnel</span><a href="#contact" data-need="ia" data-program="Techniques de prompting professionnel" data-cta="programme">Demander ce programme</a></li>
+                        <li><span>Automatisation des tâches</span><a href="#contact" data-need="ia" data-program="Automatisation des tâches" data-cta="programme">Demander ce programme</a></li>
+                        <li><span>IA appliquée aux ressources humaines</span><a href="#contact" data-need="ia" data-program="IA appliquée aux ressources humaines" data-cta="programme">Demander ce programme</a></li>
+                        <li><span>IA pour les commerciaux et les managers</span><a href="#contact" data-need="ia" data-program="IA pour les commerciaux et les managers" data-cta="programme">Demander ce programme</a></li>
+                      </ul>
+          <a class="btn btn-block" href="#contact" data-need="ia" data-cta="dialogue-ia">Être conseillé sur le bon programme</a>
+        </dialog>
+              <article class="card reveal" id="formation-anglais">
+          <span class="badge"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 8 6 6" /> <path d="m4 14 6-6 2-3" /> <path d="M2 5h12" /> <path d="M7 2h1" /> <path d="m22 22-5-10-5 10" /> <path d="M14 18h6" /></svg></span>
+          <p class="kicker">Anglais professionnel</p>
+          <h3>Développez la communication internationale de vos équipes.</h3>
+          <p>Travaillez l’anglais à partir des situations que vos collaborateurs rencontrent : réunions, clients, négociations.</p>
+          <h4>Formations proposées</h4>
+          <ul class="chips"><li>Anglais professionnel</li><li>Anglais commercial</li><li>Anglais des affaires</li><li>Anglais pour les réunions et visioconférences</li><li>Anglais pour les équipes commerciales</li><li>Anglais pour les dirigeants et managers</li></ul>
+          <h4>Bénéfices visés</h4>
+          <ul class="checks small"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg>Améliorer la communication avec les clients</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg>Faciliter les échanges internationaux</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg>Renforcer l’aisance à l’oral</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg>Améliorer la qualité des échanges professionnels</li></ul>
+          <button type="button" class="btn btn-block" data-open="dlg-anglais" data-cta="carte-anglais">Découvrir les formations anglais</button>
+        </article>
+        <dialog id="dlg-anglais" aria-labelledby="dlg-t-anglais">
+          <button type="button" class="close" data-close aria-label="Fermer"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></svg></button>
+          <h3 id="dlg-t-anglais">Formations Anglais professionnel</h3>
+          <p>Sélectionnez un programme : votre demande sera préremplie. Contenu, durée, prérequis et tarif sont précisés dans la proposition.</p>
+          <ul class="programs">
+                        <li><span>Anglais professionnel</span><a href="#contact" data-need="anglais" data-program="Anglais professionnel" data-cta="programme">Demander ce programme</a></li>
+                        <li><span>Anglais commercial</span><a href="#contact" data-need="anglais" data-program="Anglais commercial" data-cta="programme">Demander ce programme</a></li>
+                        <li><span>Anglais des affaires</span><a href="#contact" data-need="anglais" data-program="Anglais des affaires" data-cta="programme">Demander ce programme</a></li>
+                        <li><span>Anglais pour les réunions et visioconférences</span><a href="#contact" data-need="anglais" data-program="Anglais pour les réunions et visioconférences" data-cta="programme">Demander ce programme</a></li>
+                        <li><span>Anglais pour les équipes commerciales</span><a href="#contact" data-need="anglais" data-program="Anglais pour les équipes commerciales" data-cta="programme">Demander ce programme</a></li>
+                        <li><span>Anglais pour les dirigeants et managers</span><a href="#contact" data-need="anglais" data-program="Anglais pour les dirigeants et managers" data-cta="programme">Demander ce programme</a></li>
+                      </ul>
+          <a class="btn btn-block" href="#contact" data-need="anglais" data-cta="dialogue-anglais">Être conseillé sur le bon programme</a>
+        </dialog>
+              <article class="card reveal" id="formation-marketing">
+          <span class="badge"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z" /> <path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14" /> <path d="M8 6v8" /></svg></span>
+          <p class="kicker">Marketing digital</p>
+          <h3>Développez votre visibilité et accélérez votre croissance.</h3>
+          <p>Donnez à vos équipes les méthodes pour structurer votre présence en ligne et votre prospection.</p>
+          <h4>Formations proposées</h4>
+          <ul class="chips"><li>Stratégie marketing digital</li><li>Réseaux sociaux</li><li>Community management</li><li>Référencement SEO</li><li>Google Ads et Meta Ads</li><li>Prospection digitale</li><li>Marketing automation</li></ul>
+          <h4>Bénéfices visés</h4>
+          <ul class="checks small"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg>Améliorer la visibilité de l’entreprise</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg>Développer l’acquisition de clients</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg>Optimiser les campagnes marketing</li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg>Structurer la communication digitale</li></ul>
+          <button type="button" class="btn btn-block" data-open="dlg-marketing" data-cta="carte-marketing">Découvrir les formations marketing</button>
+        </article>
+        <dialog id="dlg-marketing" aria-labelledby="dlg-t-marketing">
+          <button type="button" class="close" data-close aria-label="Fermer"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></svg></button>
+          <h3 id="dlg-t-marketing">Formations Marketing digital</h3>
+          <p>Sélectionnez un programme : votre demande sera préremplie. Contenu, durée, prérequis et tarif sont précisés dans la proposition.</p>
+          <ul class="programs">
+                        <li><span>Stratégie marketing digital</span><a href="#contact" data-need="marketing" data-program="Stratégie marketing digital" data-cta="programme">Demander ce programme</a></li>
+                        <li><span>Réseaux sociaux</span><a href="#contact" data-need="marketing" data-program="Réseaux sociaux" data-cta="programme">Demander ce programme</a></li>
+                        <li><span>Community management</span><a href="#contact" data-need="marketing" data-program="Community management" data-cta="programme">Demander ce programme</a></li>
+                        <li><span>Référencement SEO</span><a href="#contact" data-need="marketing" data-program="Référencement SEO" data-cta="programme">Demander ce programme</a></li>
+                        <li><span>Google Ads et Meta Ads</span><a href="#contact" data-need="marketing" data-program="Google Ads et Meta Ads" data-cta="programme">Demander ce programme</a></li>
+                        <li><span>Prospection digitale</span><a href="#contact" data-need="marketing" data-program="Prospection digitale" data-cta="programme">Demander ce programme</a></li>
+                        <li><span>Marketing automation</span><a href="#contact" data-need="marketing" data-program="Marketing automation" data-cta="programme">Demander ce programme</a></li>
+                      </ul>
+          <a class="btn btn-block" href="#contact" data-need="marketing" data-cta="dialogue-marketing">Être conseillé sur le bon programme</a>
+        </dialog>
+            </div>
+      <p class="center">Un besoin qui touche plusieurs domaines ? <a href="#contact" data-need="plusieurs" data-cta="multi">Construisons un parcours combiné</a>.</p>
+    </div>
+  </section>
+
+  <section id="pourquoi" class="sec">
+    <div class="wrap grid2">
+      <figure class="visual reveal"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNTIwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjUyMCI+PHJlY3Qgd2lkdGg9IjY0MCIgaGVpZ2h0PSI1MjAiIGZpbGw9IiNlOGVlZmIiLz48Y2lyY2xlIGN4PSI1NjAiIGN5PSI2MCIgcj0iMTUwIiBmaWxsPSIjZDhlNGZkIi8+PGNpcmNsZSBjeD0iNDAiIGN5PSI0NzAiIHI9IjEzMCIgZmlsbD0iI2Q5ZWZlYyIvPjxyZWN0IHg9IjMwMCIgeT0iNjAiIHdpZHRoPSIyOTAiIGhlaWdodD0iMjMwIiByeD0iMTQiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iIzE1MzQ1MSIgc3Ryb2tlLXdpZHRoPSI2Ii8+PGNpcmNsZSBjeD0iMzM1IiBjeT0iOTgiIHI9IjEzIiBmaWxsPSIjMjU2M0VCIi8+PHBhdGggZD0iTTMyOSA5OGw0IDUgOC0xMCIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiLz48cmVjdCB4PSIzNjIiIHk9IjkzIiB3aWR0aD0iMTcwIiBoZWlnaHQ9IjEwIiByeD0iNSIgZmlsbD0iI2MzY2ZkZiIvPjxjaXJjbGUgY3g9IjMzNSIgY3k9IjE0NCIgcj0iMTMiIGZpbGw9IiMwRjc2NkUiLz48cGF0aCBkPSJNMzI5IDE0NGw0IDUgOC0xMCIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiLz48cmVjdCB4PSIzNjIiIHk9IjEzOSIgd2lkdGg9IjEzMCIgaGVpZ2h0PSIxMCIgcng9IjUiIGZpbGw9IiNjM2NmZGYiLz48Y2lyY2xlIGN4PSIzMzUiIGN5PSIxOTAiIHI9IjEzIiBmaWxsPSIjMTUzNDUxIi8+PHBhdGggZD0iTTMyOSAxOTBsNCA1IDgtMTAiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIi8+PHJlY3QgeD0iMzYyIiB5PSIxODUiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTAiIHJ4PSI1IiBmaWxsPSIjYzNjZmRmIi8+PGNpcmNsZSBjeD0iMzM1IiBjeT0iMjM2IiByPSIxMyIgZmlsbD0iIzI1NjNFQiIvPjxwYXRoIGQ9Ik0zMjkgMjM2bDQgNSA4LTEwIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIvPjxyZWN0IHg9IjM2MiIgeT0iMjMxIiB3aWR0aD0iMTEwIiBoZWlnaHQ9IjEwIiByeD0iNSIgZmlsbD0iI2MzY2ZkZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE2NSAzMDApIHNjYWxlKDEuNDUpIj48cGF0aCBkPSJNLTM0IC05NnEtOCA2MiA0IDc0aDYwcTEyLTEyIDQtNzR6IiBmaWxsPSIjMjMxODE1Ii8+PHBhdGggZD0iTS01OCA2MnEwLTkyIDU4LTkydDU4IDkyeiIgZmlsbD0iIzE1MzQ1MSIvPjxyZWN0IHg9Ii0xMSIgeT0iLTQ4IiB3aWR0aD0iMjIiIGhlaWdodD0iMjYiIHJ4PSIxMCIgZmlsbD0iI2M5OGQ2NSIvPjxjaXJjbGUgY3k9Ii03MCIgcj0iMzAiIGZpbGw9IiNjOThkNjUiLz48cGF0aCBkPSJNLTMxIC03MnEtMi0zNCAzMS0zNHQzMSAzNHEtMTQtNC0yNC0xOHEtMTQgMTYtMzggMTh6IiBmaWxsPSIjMjMxODE1Ii8+PC9nPjxwYXRoIGQ9Ik0yMDUgMzAwcTUwIDggMTAwLTYyIiBzdHJva2U9IiMxNTM0NTEiIHN0cm9rZS13aWR0aD0iMjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZmlsbD0ibm9uZSIvPjxjaXJjbGUgY3g9IjMxMCIgY3k9IjIzMiIgcj0iMTIiIGZpbGw9IiNjOThkNjUiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzODAgNDAwKSBzY2FsZSgxLjEpIj48cGF0aCBkPSJNLTU4IDYycTAtOTIgNTgtOTJ0NTggOTJ6IiBmaWxsPSIjMjU2M0VCIi8+PHJlY3QgeD0iLTExIiB5PSItNDgiIHdpZHRoPSIyMiIgaGVpZ2h0PSIyNiIgcng9IjEwIiBmaWxsPSIjZjJjOWE1Ii8+PGNpcmNsZSBjeT0iLTcwIiByPSIzMCIgZmlsbD0iI2YyYzlhNSIvPjxwYXRoIGQ9Ik0tMzEgLTcycS0yLTM0IDMxLTM0dDMxIDM0cS0xNC00LTI0LTE4cS0xNCAxNi0zOCAxOHoiIGZpbGw9IiM1YjNhMjEiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTI1IDQwMCkgc2NhbGUoMS4xKSI+PHBhdGggZD0iTS0zNCAtOTZxLTggNjIgNCA3NGg2MHExMi0xMiA0LTc0eiIgZmlsbD0iIzE0MTAwZSIvPjxwYXRoIGQ9Ik0tNTggNjJxMC05MiA1OC05MnQ1OCA5MnoiIGZpbGw9IiMwRjc2NkUiLz48cmVjdCB4PSItMTEiIHk9Ii00OCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjI2IiByeD0iMTAiIGZpbGw9IiM4ZDVhM2MiLz48Y2lyY2xlIGN5PSItNzAiIHI9IjMwIiBmaWxsPSIjOGQ1YTNjIi8+PHBhdGggZD0iTS0zMSAtNzJxLTItMzQgMzEtMzR0MzEgMzRxLTE0LTQtMjQtMThxLTE0IDE2LTM4IDE4eiIgZmlsbD0iIzE0MTAwZSIvPjwvZz48cmVjdCB4PSIyNzAiIHk9IjQ1MCIgd2lkdGg9IjM0MCIgaGVpZ2h0PSIxOCIgcng9IjkiIGZpbGw9IiMxNTM0NTEiLz48cmVjdCB4PSI0MzIiIHk9IjQ2OCIgd2lkdGg9IjE2IiBoZWlnaHQ9IjUyIiBmaWxsPSIjM2E1NTczIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDQwIDQ0MCkiPjxyZWN0IHg9Ii01MiIgeT0iLTYyIiB3aWR0aD0iMTA0IiBoZWlnaHQ9IjY0IiByeD0iNyIgZmlsbD0iI2M5ZDZlOCIvPjxjaXJjbGUgY3k9Ii0zMCIgcj0iOCIgZmlsbD0iI0ZGRkZGRiIvPjxyZWN0IHg9Ii02NiIgeT0iMiIgd2lkdGg9IjEzMiIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzlmYjJjYyIvPjwvZz48L3N2Zz4=" alt="Formateur et responsables d’entreprise construisant un programme de formation" width="640" height="520" loading="lazy"></figure>
+      <div>
+        <h2>Pourquoi choisir INADOR pour former vos collaborateurs ?</h2>
+        <ul class="why">
+        <li class="reveal"><span class="badge sm"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" /> <circle cx="12" cy="12" r="6" /> <circle cx="12" cy="12" r="2" /></svg></span><div><h3>Adaptée aux PME</h3><p>Une approche construite autour de vos besoins spécifiques et de vos contraintes.</p></div></li><li class="reveal"><span class="badge sm"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 5H3" /> <path d="M12 19H3" /> <path d="M14 3v4" /> <path d="M16 17v4" /> <path d="M21 12h-9" /> <path d="M21 19h-5" /> <path d="M21 5h-7" /> <path d="M8 10v4" /> <path d="M8 12H3" /></svg></span><div><h3>Programmes personnalisables</h3><p>Objectifs, exemples et rythme ajustés à votre activité.</p></div></li><li class="reveal"><span class="badge sm"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" /></svg></span><div><h3>Orientée pratique</h3><p>Des mises en situation issues du quotidien professionnel.</p></div></li><li class="reveal"><span class="badge sm"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 22v-1a3 3 0 0 0-3-3H5a3 3 0 0 0-3 3v1" /> <path d="M22 16v-1a3 3 0 0 0-3-3h-4" /> <circle cx="16" cy="5" r="3" /> <circle cx="8" cy="11" r="3" /></svg></span><div><h3>Accompagnement</h3><p>Un suivi des collaborateurs au fil de leur parcours.</p></div></li><li class="reveal"><span class="badge sm"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 2v3" /> <path d="M17 15.5v1.7l1 .625" /> <path d="M21 8.936V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.935" /> <path d="M3 9h9.873" /> <path d="M8 2v3" /> <circle cx="17" cy="17" r="5" /></svg></span><div><h3>Formats flexibles</h3><p>Présentiel, distanciel ou hybride.</p></div></li><li class="reveal"><span class="badge sm"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /> <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /> <path d="M12 11h4" /> <path d="M12 16h4" /> <path d="M8 11h.01" /> <path d="M8 16h.01" /></svg></span><div><h3>Diagnostic préalable</h3><p>Les besoins sont identifiés avant toute proposition.</p></div></li>        </ul>
+        <a class="btn" href="#contact" data-cta="pourquoi">Parler de votre projet <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="methode" class="sec navy">
+    <div class="wrap">
+      <header class="head"><h2>Comment ça marche ?</h2><p>Quatre étapes, de votre premier message à la formation.</p></header>
+      <ol class="steps">
+      <li class="reveal"><span class="badge"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /></svg></span><h3>Prise de contact</h3><p>Vous présentez votre entreprise et vos objectifs.</p></li><li class="reveal"><span class="badge"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /></svg></span><h3>Diagnostic</h3><p>Nous identifions avec vous les compétences à développer.</p></li><li class="reveal"><span class="badge"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></svg></span><h3>Proposition</h3><p>Nous élaborons un programme adapté.</p></li><li class="reveal"><span class="badge"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /> <path d="M22 10v6" /> <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></svg></span><h3>Formation</h3><p>Nous organisons et réalisons le parcours choisi.</p></li>      </ol>
+      <p class="center"><a class="btn btn-light" href="#contact" data-cta="methode">Démarrer par un diagnostic gratuit</a></p>
+    </div>
+  </section>
+
+  <section id="financement" class="sec">
+    <div class="wrap">
+      <div class="finance reveal">
+        <span class="badge"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1" /> <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" /></svg></span>
+        <div>
+          <h2>Formations et financement</h2>
+          <p>Les modalités, tarifs, prérequis et éventuelles possibilités de financement sont étudiés selon le programme et la situation de votre entreprise.</p>
+          <p class="note">Aucune prise en charge n’est garantie : elle dépend d’une vérification préalable de l’éligibilité et de l’accord du financeur (par exemple votre OPCO).</p>
+                    <div class="cert">
+                        <p>La certification qualité a été délivrée au titre de la catégorie d’action suivante : actions de formation.</p>
+          </div>
+                    <a class="btn" href="#contact" data-cta="financement">Étudier mon projet</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="sec soft">
+    <div class="wrap form-grid">
+      <div class="pitch">
+        <h2>Recevez une proposition de formation pour votre PME</h2>
+        <p>Décrivez votre besoin en quelques minutes. Le diagnostic est gratuit.</p>
+        <ul class="checks">
+          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg>Un échange sur vos objectifs</li>
+          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg>Une identification des compétences à développer</li>
+          <li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg>Une proposition adaptée à votre situation</li>
+        </ul>
+                      </div>
+      <div class="form-card">
+        <noscript><p class="status error">Activez JavaScript pour envoyer le formulaire.</p></noscript>
+        <form id="lead-form" novalidate data-campaign="">
+          <fieldset><legend>Votre entreprise</legend>
+            <div class="row">
+              <label>Raison sociale *<input name="company" autocomplete="organization" required></label>
+              <label>SIREN <small>(facultatif)</small><input name="siren" inputmode="numeric" maxlength="11"></label>
+              <label>Secteur d’activité *<input name="sector" required></label>
+              <label>Effectif *<select name="size" required><option value="">Choisir…</option><option value="lt5">Moins de 5 salariés</option><option value="5-10">5 à 10 salariés</option><option value="11-49">11 à 49 salariés</option><option value="50-250">50 à 250 salariés</option><option value="gt250">Plus de 250 salariés</option></select></label>
+            </div>
+          </fieldset>
+          <fieldset><legend>Vos coordonnées</legend>
+            <div class="row">
+              <label>Nom et prénom *<input name="name" autocomplete="name" required></label>
+              <label>Fonction *<input name="job" autocomplete="organization-title" required></label>
+              <label>Email professionnel *<input type="email" name="email" autocomplete="email" required></label>
+              <label>Téléphone professionnel *<input type="tel" name="phone" autocomplete="tel" required></label>
+            </div>
+          </fieldset>
+          <fieldset data-field="need"><legend>Besoin en formation *</legend>
+            <div class="pills"><label><input type="radio" name="need" value="ia" required><span>Intelligence artificielle</span></label><label><input type="radio" name="need" value="anglais" required><span>Anglais professionnel</span></label><label><input type="radio" name="need" value="marketing" required><span>Marketing digital</span></label><label><input type="radio" name="need" value="plusieurs" required><span>Plusieurs formations</span></label></div>
+            <div class="pills sub" id="domains" hidden><p>Lesquelles ?</p><label><input type="checkbox" name="domains[]" value="ia"><span>Intelligence artificielle</span></label><label><input type="checkbox" name="domains[]" value="anglais"><span>Anglais professionnel</span></label><label><input type="checkbox" name="domains[]" value="marketing"><span>Marketing digital</span></label></div>
+            <p class="chosen" hidden>Programme visé : <strong></strong> <button type="button" class="link">Retirer</button></p>
+            <input type="hidden" name="program">
+          </fieldset>
+          <fieldset data-field="trainees"><legend>Nombre de collaborateurs à former *</legend>
+            <div class="pills"><label><input type="radio" name="trainees" value="1-5" required><span>1 à 5</span></label><label><input type="radio" name="trainees" value="6-10" required><span>6 à 10</span></label><label><input type="radio" name="trainees" value="11-20" required><span>11 à 20</span></label><label><input type="radio" name="trainees" value="21-50" required><span>21 à 50</span></label><label><input type="radio" name="trainees" value="50+" required><span>Plus de 50</span></label></div>
+          </fieldset>
+          <fieldset data-field="format"><legend>Format souhaité *</legend>
+            <div class="pills"><label><input type="radio" name="format" value="presentiel" required><span>Présentiel</span></label><label><input type="radio" name="format" value="distanciel" required><span>Distanciel</span></label><label><input type="radio" name="format" value="hybride" required><span>Hybride</span></label><label><input type="radio" name="format" value="adefinir" required><span>À définir</span></label></div>
+          </fieldset>
+          <label>Message<textarea name="message" rows="4" maxlength="3000" placeholder="Décrivez brièvement vos besoins ou vos objectifs de formation."></textarea></label>
+          <label class="hp" aria-hidden="true">Ne pas remplir<input name="website" tabindex="-1" autocomplete="off"></label>
+          <label class="consent"><input type="checkbox" name="optin" value="1"><span>J’accepte de recevoir des informations sur les formations INADOR (facultatif).</span></label>
+          <p class="note">Les données saisies servent à traiter votre demande. Vos droits et la durée de conservation sont détaillés dans la <a id="confidentialite" href="#confidentialite" data-open="dlg-confidentialite">politique de confidentialité</a>. * Champs obligatoires.</p>
+                    <p class="status" role="alert" hidden></p>
+          <button class="btn btn-block" type="submit">Recevoir une proposition personnalisée</button>
+        </form>
+        <div id="lead-ok" hidden tabindex="-1">
+          <span class="badge"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg></span>
+          <h3>Merci, votre demande est bien enregistrée.</h3>
+          <p>Notre équipe vous contactera pour échanger sur vos objectifs.</p>
+          <a class="btn btn-ghost" href="#formations">Revoir les formations</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="sec">
+    <div class="wrap narrow">
+      <header class="head"><h2>Questions fréquentes</h2></header>
+      <details><summary><h3>À qui s’adressent vos formations ?</h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /> <path d="M12 5v14" /></svg></summary><p>Aux PME françaises, généralement de 5 à 250 salariés : dirigeants, managers, équipes commerciales, RH, marketing et fonctions support.</p></details><details><summary><h3>Les formations sont-elles adaptées aux débutants ?</h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /> <path d="M12 5v14" /></svg></summary><p>Oui. Le diagnostic préalable permet d’identifier le niveau de chacun et de proposer un programme adapté, de l’initiation au perfectionnement. Les prérequis éventuels sont précisés pour chaque programme.</p></details><details><summary><h3>Peut-on former plusieurs collaborateurs simultanément ?</h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /> <path d="M12 5v14" /></svg></summary><p>Oui. Les parcours peuvent être organisés pour un ou plusieurs groupes, selon les niveaux, les métiers et vos contraintes de planning.</p></details><details><summary><h3>Proposez-vous des formations à distance ?</h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /> <path d="M12 5v14" /></svg></summary><p>Oui. Les parcours sont personnalisables en présentiel, à distance ou en format hybride.</p></details><details><summary><h3>Peut-on personnaliser le contenu ?</h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /> <path d="M12 5v14" /></svg></summary><p>Oui. Les objectifs, les exemples et les exercices sont ajustés à votre secteur et aux situations de travail de vos collaborateurs.</p></details><details><summary><h3>Quelles sont les modalités de financement ?</h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /> <path d="M12 5v14" /></svg></summary><p>Elles dépendent du programme et de la situation de votre entreprise. Des possibilités de financement, notamment auprès de votre opérateur de compétences (OPCO), peuvent être étudiées. Aucune prise en charge n’est acquise avant vérification de l’éligibilité et accord du financeur.</p></details><details><summary><h3>Comment obtenir un devis ?</h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14" /> <path d="M12 5v14" /></svg></summary><p>Remplissez le formulaire de cette page. Nous échangeons sur vos objectifs, puis nous vous adressons une proposition adaptée.</p></details>    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <h2>Préparez vos équipes aux compétences de demain</h2>
+      <p>Commencez par un diagnostic gratuit de vos besoins.</p>
+      <a class="btn btn-light" href="#contact" data-cta="bas-de-page">Demander un diagnostic gratuit</a>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p class="brand"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABZCAYAAADB7SFdAAAQCElEQVR42u2de5BkdXXHP6enZ3eZjYu7vCKwPiqVAqNIVUyQCkQUlSgsECFISKxgFRWjgoqQQKAEVCwlsQpMiMQKBFh5qpSCVCAB3RAhETXJoqBxkYfIq1hW9j07M919v/mjzy978vN2T79mpmd3btWtvtPTfR/ne97n/E7DPNokVcLxjZJWp/clGQvbjBJ/xF/HJP2Ddm5XLYAw88Sv+utySf/mhK/7Lkk3+f8tSsnCNljiv0bSWif4VJCAdHyTpNEoLQtb/8RPBD1G0jNO6Jp+eUvvrZG0cgGE/glvQeevClxeV+stgfC0pIOj9Cxs3RPf/PjPJE1IKiQ1NP0WQfj1BRB68HQS90u62YlZ+N7plqTkWUnvWlBH3buZJunLgaO7IX7aorSck+zJgps6vafzajekrYxttyAkafjIQqwwPfFfP42n08tWBBA+EaRsIVZwVZOI/weSXhww8cvswj9LWrbb24UYsUo6q4XuHvSWXNkHJL1stwUhS6h9KnDoTBI/d1O/J+l1u52bGnTwIkm3B+IXPer3og919KKkI3YbEALxl0u6pySn0y3xy467BWGbpGNj2mNX93QOlvTDPo1to0SvN/o4z6SkVbusJISE2mGSftEn8RPnbpB0gqQ3+XGv54wgnLHLxQqB8w+XtLGDhFonBvRJSYeEa7xO0mN9gFCE7122y4AQiH+ypK19upmJQGslvSqdP1xjpaSH+gBhMkjnVTEvNd8DrIsG4OMngl4vaSz33zPj3ksaoyFpu6uyxyVtlvSZeVlhc9FNBLl4AG5mMrLXlMURlNeL13TpYdUkbZL0vKuytQ7EFcF+VeZbgPWZPrOZ0cf/u6ASKtNdX9Kekh7s0N4UXm/YKOk5B+BhSd/1msI3JO019FFz4MBlkm7r09g2QhLt/G6MYgDh5ZK+lJ2vlVe1XdJLDsATkn7srvL3JD0l6fuSDpwpN9UGYWzNrC5pOXA38CagDvRysw1gxF9PMrNvSBoxs0Y3kmhmhR+fDVzh56uUPG8dmAImw+uEv48f7wU8A5xmZk+n5x0UAJV+Od+Jv18gfq1P4o8DJzjxR7shPoCZFckRMLPPA+f4eQvff+kxwv8K/xs/XgT8AtgX+Kqk3/Dnrc45AP6ADUlHAfc78RtALyF93Yn0E+BoM7vLz1/rSazNlAhlZlcAH/XzV0pAUAChEY7rLhECNgJLga9L+s1BgmC9RrdmVpN0KnCLnydxcK+c/zDwDjN7wb2Pehf3p/g8SQUFKW1IOh64GtgvXLPmamaHv074e7UARmLUuoMwBnzMzO4YhDqybn385vNZIekk4CuBq3ohfuHf/1dXO9sG5ZFlICQ79Vrgm8D+TvS6v0458Sed8LWM+GkXsAewHDjbzG7uFwTr0bh9FjgvfN96JL45558GbHPbUfP3lZ1XLThf4bMVoDCzZyWZmalEag8F7nFOXu/fq4e9EbjfgupKe9XV7K8CF5rZ59O5ZwyAIMaLgZuBk3Kx72Ob8HNUM7FvB0DS00lVJMIVriYuN7NP59wZnuNQ4EZghRvZkWCAo7FOxB8Jx9UAxoHAuWZ2uduERgR9IACEm94HuB44Nng6c5UrUXAda2Gv+/9eAfyFmX0hJ0z2PFcBR7iRHQ3cXwTuL5OCSnBr9wU+bWafTGq6GxCsQx//IODrwGv78PE7MaKdfrZWojbqwZNpuCRc6iAk45yDMApcB5wM/DwY2wSAZcSOxB8J9/MK4FrgTDObym1QTwAE4h8J3Obew0wQv1ugiozwygif/k5B1HWuJorMjlX8vUXArcAxDsJI5qpakIKohizsDTfs9wC/n9RqJyBYC08nBVinuNoZ68PNHPRWlBjLRtDd9XA84dx5H3CqmW1vAcIocA1wIvCzEMtUSvR+tUQNJQ9phYNwgplNdiIJlRLiV5z4H3Y3c6wPN5NZUlVW4hWl9MOTwGHAlyQtdYKPxKgZqJvZ6Q7CMmC7f58StRNf4/WrwCaXpFskLY7XmhYAR0uuGy8F/jZw1rCkYy0jcpk7SlBJyaV9wu3Xakkr/BlHMrtQMbM/By51dZu8okh8yzy03ENaBGwF3g3cKWl5vFZLzgmiuBS4yUWxVQKLIbEBudppBGNcD57RlP+9HXiZc+mHzGxdTPRlqvd9wF8Bm52o1WmkIKqjROxR4DHgPWa2tlXAZsHYjgH/BLxlCIxtu7RFkRndRiB4o8RDiuBMune0DDjDzO4viRUSPU4G/tE5OhF0JJOGMi/JQnZg1OOMo83sh2UgJAlYBnwNeJsbrupcp7lbcH/0fOqZqqmXANDIwEqJv9GQ01nTJnVxogdsG/2aSzLuz42xZVojZVTXA8eZ2X/mIJikNwM3AK9kfm2R+6cyji8ySck/Mw48DewN3Ghmt0wDwtXhu0ucQdsFZ9F9TXZkE/BOM/tuBMEknQvs4ze6B7DYv1DLHsSCvos6MeZ1UiS6t59L07iTZZJjbYxr/n6umuqB0yMhiiAZhYOx2c9xCHCR62trAcJhwGrgANcQe2RqyDIpyJ8jufCbgd/LQWChVb5trTl1eOwflsmOe9F/0vcJ/7vWpg6eukI2Sfqd/0sQuotkrXLrPaQOrMvUwmylMFp+f7rcTZCEfYBvudRsCxrASnJH1ib9vhV4l5n9u81Sxd+GhOAtzztdxJol8W4DDnevqsw1tQ5qIBuB06rOAY0FRdQx+FPAS+5J1YNBtg4D1mRflwN3mqR3A+91kRopCe2jS6USri6yPH78biMY8/xBWkWy6f2aG62XQulwMvN+ijbEaldPKEISLX32gVaMGFTQK4F/AQ4O3F9pYXhpU/+uAj8AzqwC9wLvBN4/TzixFgrmU+E4AZLeX5x5QgpMtDVEx4cAnwC+XZY8C8Rf6Sn5V3twNRY4ulvifws42cw2W7jQJX4jE10WWzRL9qMs4EqphrQ3sqJ6UZIlTZ9Z5Jx8cVkckOn9w4Argdc4wGOugkazyLjShkYNp+tXgfd63aBaDTmQT7rL9XG/2WHLA5UFOIkDR53j8wJNrJYBbACecgL+GvDR0AJTb5GS/xBwmTPmVIiGlamwSotWnyR5VeBTZnZJavo1s3rVzJKPWjWziyQVwMUt6rJzDUAe8o9kBBhpEdhF8A5wwM4ysydTc1lGfALxL3fgUrZzpI3aKTKaKWRLLzCzy9zjLJK0WQt9d6oXYpYMWTq6UZJoy1MQZTmgpPeX+vF7nPg551dCDv9C4I9celKGYDRLypUVZxSi76rbmT81s1vLCvfVrKMsdZN9WdILwJ3ArwwRCDZN8qvMw6rQ7P3ZD9jiPZ5lnJ/0/Qqa9d2DPIm2Z2gSUwlDRFVTCSXNUb/eMe1SD5WStr4Ewn00OyBSxDeMsYKVqJoclB3ucz8KHG9mj+cNv6HNcoVnhQ9xT2dZVnxvBMOfOwC10OhVdfBS8m20Vd6n0qK3MoFwv5fY1vuN1IeoKFOWmIu2oer3uxK4HTjR2x4rJcSvS3oDzQbjfYEXnfjVLOGokiaAWuis3uoGfi1wpJl9Z7oe10qbBtcEwneANwM/Cg8111xvbVy95HaOA68CvmZm53vmN085j/pzHg3c4TZikxvbvFs6977yruodngW+CXiLmf00V3Ndd0f7zY2Y2TrgKOCB0D44SI5ulOxFi10lgMS8/4SrzZXAajP7sGc7VUL8mmcC7nBjuS00aOWdcipJeysEWAd6oPY+M9vS6bqGblsTl7o4v91BGJ1jVRQDr9jdvAP4GzO7JhBfWedHw+cIXQo8F1ILiQHyjri8P6gaVN4+Hqidt5N3+2zMatWc641M17mL1k+vUHLXNgCPuLfVaJMbUpse0UaIfhcDnzOze0qMbcWJ0/DI/xLgcdfhZKVOldR+IyhyEJbQbPy6Ne/Am4n29NjUdBlwflhcYT12R/8MeLuZPTHodWs58cO9Xwmc5eDXMs+mVqLqKhn3J6D3BU43s9tnrDm3RedcEuHzaLZvFD2uuElSsB5YZWbfD4sz+jLULRZpJB//xKDPd4RMa2z4LbLnqgQVtacHZx9MxO+1vNjrCpmYK/kA8AV2tmJUelwhs4Fm+8bD/fTbt7Ffe7mb+dtZ282Ue0wTJYm9RtagNeXEfx44x8we6re2WxnAGqwvAqtCvqTbgC2J9N7A3ZJ+y72T6oBWcDYk7Q+sKSF+bCushuJKtaTbYZxmn+nTNFdwPtSJmzmjqyQDCHcDR9JcztlLwJbC9wOA+yT9YXKBB7B89iAn/htaNJxVSnp9cg+o7qnox4A/NrNN3S6fnREAMhDWedT8ZI8BWyWscLlF0gXOvdU+iL8KeNDzOo0WDWdlVa349xTN5UhfAY41sxfzaJohWy2/0leX9zM+Jq2yP7fbySVhvsMp4TzTrdqv+0SX9T6i4AlJP5L035JeCPcx3MM7Agh7SrprQCBckOfqOxj4fWo4T6dTWibCyIKfSlrnowo+MK/G14R5DRVJq/sY2tGQtMOP/94DwFbTUuLA74+HYR+NLsfibPGZ08+5JLx1Xo4yc+InIK7occphzTvQNvj37i2b95nUgr9e28GAjnbbZr/ms5LeOK/nyGXDWc/21r1uuLLuErDNQahJujuAUAm7Sbo1zAkq+hzsumv8/kA2PetY76PsdHpWmuU2FWb6TEi6z4eDxOtc3+cYzKkw2njJLjdVN3gmq1zEO/FMGk6YcfdQNvpUq3FJj3iz7HIfqtTrfKJo7G8PdmZktkt6szLEz33zozyl/fJpVuLUQ5kvJsmmaJYYf+6+/aE9ruhRWHz4l8Bfe4dIx2t85xUAGQivp9l18cY2xKu1ACGljMd8l6eyK11mYlMQ9kEz+2JoF9Fs0mRWg4pQYXsEOBr4jzYVtkqLrocidDpsbbPYY7ru5AL4Eyf+6FwQn7loNUnLNs1si3ddrKFZWatNoyoU0gNFSCEUXbRHpo6/54C3mdkNqWg+F8Rnrnp9HISKmW0GjqPZbz9aMrEqX2xHydrdkS4bY58C3mpm3x6GZUJzltcIsxsmzOwU4HMhkxpz8/UWsxu6aQtPxL/L20UeHZY1WnOaWAoD9ipmdh7NdsDRsKhO2SyGstpwOwAUiH+1mR1nZs+kxthhcNHnPLPnulfOkZ8FPuJeTTXco7K2kHxIU6tpWvh5rjWz96fIeTbdzKEHoKTCdiVwehgKNVmyuqWYZo1CXAFzppmdUdYbNEy9lUM1dd3BOJxmEWQxzaapfPbnIv/fHuxct0uoMW+jWTq8d1DVq11WAlpU2B4EjnfiL2Vnx3G1ZJabZfNHN9DsBb23l+GvuzUAGQg/oFnwH6fZLDvZZtptMraPAr/rMyCqg+qu2K0AyED4sQdszwfuHuf/t5JMOvG/CRxhZj8ZRMfCbg1Alrr4H5r9qP9Fsy9nSxaYjdFcPnqCmW0YZp3PLvD7Yzf6z42s84K5fFT9YhZ+J3LGy5zpt4Zv8GrZRkkXdjJ0Y2EbLAjmVbCPzesf3AH+FylzdN75CNzLAAAAAElFTkSuQmCC" alt="" width="34" height="34" loading="lazy"><span class="word" role="img" aria-label="INADOR"><span aria-hidden="true">INADO<span class="mirror">R</span></span></span></p>
+    <p>Développement des compétences et transformation digitale des entreprises.</p>
+    <p class="small">La certification qualité a été délivrée au titre de la catégorie d’action suivante : actions de formation.</p>    <nav aria-label="Informations légales">
+      <a id="mentions" href="#mentions" data-open="dlg-mentions">Mentions légales</a>
+      <a id="confidentialite" href="#confidentialite" data-open="dlg-confidentialite">Politique de confidentialité</a>
+            <button type="button" class="link" id="cookies-open" hidden>Gérer les cookies</button>
+    </nav>
+    <p class="small">© 2026 INADOR</p>
+  </div>
+</footer>
+<a class="sticky btn" href="#contact" data-cta="mobile">Diagnostic gratuit</a>
+<dialog id="dlg-mentions" class="legal-dlg" aria-label="Mentions légales"><button type="button" class="close" data-close aria-label="Fermer"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></svg></button><h2>Mentions légales</h2><h2>Éditeur du site</h2><p><mark>[à compléter]</mark><br>Siège : <mark>[à compléter]</mark><br>Immatriculation : <mark>[à compléter]</mark><br>Contact : <mark>[à compléter]</mark> – <mark>[à compléter]</mark><br>Directeur de la publication : <mark>[à compléter]</mark></p><h2>Organisme de formation</h2><p>Déclaration d’activité enregistrée sous le numéro <mark>[à compléter]</mark> auprès du préfet de la région <mark>[à compléter]</mark>. Cet enregistrement ne vaut pas agrément de l’État.</p><p>La certification qualité a été délivrée au titre de la catégorie d’action suivante : actions de formation.</p><h2>Hébergement</h2><p><mark>[à compléter]</mark></p><h2>Propriété intellectuelle</h2><p>Les contenus, marques et éléments graphiques de ce site ne peuvent être reproduits sans autorisation.</p></dialog>
+<dialog id="dlg-confidentialite" class="legal-dlg" aria-label="Politique de confidentialité"><button type="button" class="close" data-close aria-label="Fermer"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></svg></button><h2>Politique de confidentialité</h2><p>Cette politique décrit le traitement des données transmises via nos pages de formation.</p><h2>Responsable du traitement</h2><p><mark>[à compléter]</mark>, <mark>[à compléter]</mark>. Contact : <mark>[à compléter]</mark>.</p><h2>Données collectées</h2><p>Informations sur l’entreprise, coordonnées professionnelles, besoin en formation, message, et origine de la visite (paramètres de campagne, site référent, page consultée). </p><h2>Finalités et bases légales</h2><ul><li>Répondre à votre demande et préparer une proposition : mesures précontractuelles et intérêt légitime.</li><li>Suivre l’origine des demandes et protéger le formulaire : intérêt légitime.</li><li>Vous envoyer des informations sur nos formations : votre consentement, si vous cochez la case prévue.</li><li>Mesurer l’audience : votre consentement.</li></ul><h2>Destinataires</h2><p>Les équipes habilitées d’INADOR et leurs sous-traitants techniques (Google pour l’hébergement, la feuille de suivi et la messagerie). Vos données ne sont pas vendues. Les transferts hors Union européenne, le cas échéant, sont encadrés par les garanties prévues par le RGPD.</p><h2>Conservation</h2><p>Les données des prospects sont conservées 36 mois après leur réception (hors clients), puis supprimées.</p><h2>Vos droits</h2><p>Accès, rectification, effacement, limitation, opposition, portabilité, retrait du consentement et directives après décès : écrivez à <mark>[à compléter]</mark>. Vous pouvez aussi saisir la CNIL (www.cnil.fr).</p><h2>Cookies</h2><p>Ces pages ne déposent pas de cookie de mesure d’audience ou de publicité.</p></dialog>
+<div id="consent" role="dialog" aria-label="Cookies" hidden><p>Nous souhaitons mesurer l’audience avec Google Analytics. Aucun cookie de mesure n’est déposé sans votre accord.</p>
+<div><button type="button" class="btn btn-ghost" data-consent="0">Refuser</button><button type="button" class="btn btn-ghost" data-consent="1">Accepter</button></div></div>
+
+<script>
+(function () {
+  'use strict';
+  var cfg = window.INADOR || {};
+  var shown = document.getElementById("cookies-open"); if (shown && cfg.ga4) shown.hidden = false;
+  var $ = function (s, c) { return (c || document).querySelector(s); };
+  var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+  function store(k, v) {
+    try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; }
+  }
+
+  /* Origine de la visite : lue dans l'URL, gardée en mémoire seulement. */
+  var q = new URLSearchParams(location.search), origin = { referrer: document.referrer, page: location.origin + location.pathname };
+  ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach(function (k) { origin[k] = q.get(k) || ''; });
+  ['gclid', 'fbclid', 'li_fat_id', 'msclkid'].forEach(function (k) { if (q.get(k) && !origin.click_id) origin.click_id = k + '=' + q.get(k); });
+
+  /* Mesure d'audience, uniquement après consentement. */
+  var consent = $('#consent'), ga = false;
+  function loadGA() {
+    if (ga || !cfg.ga4) return;
+    ga = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', cfg.ga4);
+    var s = document.createElement('script');
+    s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(cfg.ga4);
+    document.head.appendChild(s);
+  }
+  function track(name, data) { if (ga && window.gtag) window.gtag('event', name, data || {}); }
+  if (cfg.ga4 && consent) {
+    // Le choix est redemandé au bout de six mois.
+    var saved = (store('inador_consent') || '').split('|');
+    if (!saved[0] || Date.now() - Number(saved[1]) > 15552e6) consent.hidden = false;
+    else if (saved[0] === '1') loadGA();
+    $$('[data-consent]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var yes = b.getAttribute('data-consent') === '1';
+        store('inador_consent', (yes ? '1' : '0') + '|' + Date.now());
+        consent.hidden = true;
+        if (yes) { window['ga-disable-' + cfg.ga4] = false; loadGA(); }
+        else {
+          window['ga-disable-' + cfg.ga4] = true;
+          document.cookie.split(';').forEach(function (c) {
+            var n = c.split('=')[0].trim();
+            if (n.indexOf('_ga') !== 0) return;
+            var parts = location.hostname.split('.');
+            var domains = ['', location.hostname, '.' + parts.slice(-2).join('.')];
+            domains.forEach(function (d) { document.cookie = n + '=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/' + (d ? ';domain=' + d : ''); });
+          });
+        }
+      });
+    });
+    var reopen = $('#cookies-open');
+    if (reopen) reopen.addEventListener('click', function () { consent.hidden = false; });
+  }
+
+  var burger = $('.burger'), nav = $('#nav');
+  if (burger) {
+    burger.addEventListener('click', function () { burger.setAttribute('aria-expanded', String(nav.classList.toggle('open'))); });
+    nav.addEventListener('click', function (e) { if (e.target.closest('a')) { nav.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); } });
+  }
+
+  $$('[data-open]').forEach(function (b) {
+    b.addEventListener('click', function (e) { e.preventDefault(); document.getElementById(b.getAttribute('data-open')).showModal(); });
+  });
+  $$('dialog').forEach(function (d) {
+    d.addEventListener('click', function (e) { if (e.target === d || e.target.closest('[data-close]')) d.close(); });
+  });
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    e.preventDefault();
+    var t = a.hasAttribute('data-open') ? null : document.getElementById(a.getAttribute('href').slice(1));
+    if (t) setTimeout(function () { t.scrollIntoView({ behavior: 'smooth' }); }, 0);
+  });
+
+  var form = $('#lead-form');
+  if ('IntersectionObserver' in window) {
+    document.documentElement.classList.add('js');
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.1 });
+    $$('.reveal').forEach(function (el) { io.observe(el); });
+    var sticky = $('.sticky'), contact = $('#contact');
+    if (sticky && contact) {
+      var update = function () {
+        var r = contact.getBoundingClientRect();
+        sticky.classList.toggle('show', window.scrollY > 600 && (r.top > window.innerHeight || r.bottom < 0));
+      };
+      window.addEventListener('scroll', update, { passive: true });
+    }
+  }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('[data-cta]');
+    if (a) track('cta_click', { cta: a.getAttribute('data-cta') });
+  });
+  if (!form) return;
+
+  var domains = $('#domains'), chosen = $('.chosen', form), program = form.elements.program;
+  function setProgram(v) { program.value = v || ''; chosen.hidden = !v; $('strong', chosen).textContent = v || ''; }
+  function syncNeed() { var c = $('input[name=need]:checked', form); domains.hidden = !(c && c.value === 'plusieurs'); }
+  function setNeed(v) {
+    var r = $('input[name=need][value="' + v + '"]', form);
+    if (r) { r.checked = true; syncNeed(); }
+  }
+  setNeed(q.get('besoin') || ($('input[name=need]:checked', form) || {}).value);
+  form.addEventListener('change', function (e) {
+    if (e.target.name === 'need') { syncNeed(); setProgram(''); }
+  });
+  $('button', chosen).addEventListener('click', function () { setProgram(''); });
+  $$('[data-need]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var d = a.closest('dialog');
+      if (d) d.close();
+      setNeed(a.getAttribute('data-need'));
+      setProgram(a.getAttribute('data-program'));
+    });
+  });
+
+  form.addEventListener('focusin', function () { track('form_start'); }, { once: true });
+
+  var status = $('.status', form), button = $('button[type=submit]', form);
+  function say(msg) { status.textContent = msg; status.className = 'status error'; status.hidden = !msg; }
+  function mark(name, msg) {
+    var el = $('[name="' + name + '"]', form);
+    if (!el) return null;
+    var box = el.type === 'radio' ? el.closest('fieldset') : el.closest('label');
+    var s = document.createElement('span');
+    s.className = 'err'; s.textContent = msg; s.id = 'err-' + name;
+    box.appendChild(s);
+    el.setAttribute('aria-invalid', 'true');
+    el.setAttribute('aria-describedby', s.id);
+    return el;
+  }
+  function clear() {
+    $$('.err', form).forEach(function (e) { e.remove(); });
+    $$('[aria-invalid]', form).forEach(function (e) { e.removeAttribute('aria-invalid'); e.removeAttribute('aria-describedby'); });
+    say('');
+  }
+  function showErrors(errs) {
+    var first = null;
+    Object.keys(errs).forEach(function (k) { var el = mark(k, errs[k]); if (el && !first) first = el; });
+    if (first) first.focus();
+  }
+  function validate() {
+    var errs = {};
+    $$('[required]', form).forEach(function (el) {
+      var empty = el.type === 'radio' ? !$('[name="' + el.name + '"]:checked', form) : !el.value.trim();
+      if (empty) errs[el.name] = el.type === 'radio' || el.tagName === 'SELECT' ? 'Veuillez faire un choix.' : 'Ce champ est requis.';
+    });
+    var mail = form.elements.email;
+    if (mail.value && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail.value.trim())) errs.email = 'Indiquez une adresse email valide.';
+    return errs;
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    clear();
+    var errs = validate();
+    if (Object.keys(errs).length) { say('Veuillez vérifier les champs signalés.'); showErrors(errs); return; }
+    if (form.elements.website.value) return;
+    if (!cfg.endpoint) {
+      say('Formulaire non connecté : votre demande n’a pas été envoyée.' + (cfg.email ? ' Écrivez-nous à ' + cfg.email + '.' : ''));
+      return;
+    }
+    button.disabled = true;
+    var label = button.textContent;
+    button.textContent = 'Envoi en cours…';
+    var data = new FormData(form);
+    data.delete('website');
+    data.append('date', new Date().toISOString());
+    data.append('page_campaign', cfg.campaign || '');
+    Object.keys(origin).forEach(function (k) { data.append(k, origin[k] || ''); });
+    fetch(cfg.endpoint, { method: 'POST', body: new URLSearchParams(data) }).then(function (r) { return r.json(); }).then(function (j) {
+      if (!j.ok) throw new Error(j.message);
+      track('generate_lead', { besoin: data.get('need') });
+      form.hidden = true;
+      var ok = $('#lead-ok'); ok.hidden = false; ok.focus(); ok.scrollIntoView({ block: 'center' });
+    }).catch(function () {
+      say('L’envoi a échoué. Veuillez réessayer.' + (cfg.email ? ' Ou écrivez-nous à ' + cfg.email + '.' : ''));
+    }).then(function () { button.disabled = false; button.textContent = label; });
+  });
+})();
+
+</script>
+</body>
+</html>
